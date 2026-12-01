@@ -1,19 +1,19 @@
 {
   "python.org": {
-    "checkedAt": "2026-11-30",
+    "checkedAt": "2026-12-01",
     "checked": 35,
     "found": {
       "pyython.org": {
         "mail": true
       },
-      "pthon.org": {
-        "mail": true
+      "ython.org": {
+        "mail": false
       },
       "pyhon.org": {
         "mail": true
       },
-      "ython.org": {
-        "mail": false
+      "pthon.org": {
+        "mail": true
       },
       "pyhton.org": {
         "mail": true
@@ -21,31 +21,28 @@
       "ppython.org": {
         "mail": false
       },
-      "pythn.org": {
+      "pythoon.org": {
         "mail": true
       },
       "pytthon.org": {
         "mail": true
       },
+      "pyton.org": {
+        "mail": false
+      },
       "pytohn.org": {
         "mail": true
       },
-      "pythoon.org": {
-        "mail": true
-      },
-      "pytho.org": {
+      "pythn.org": {
         "mail": true
       },
       "pythhon.org": {
         "mail": false
       },
-      "pyton.org": {
-        "mail": false
-      },
       "python.co": {
         "mail": false
       },
-      "python.shop": {
+      "pytho.org": {
         "mail": true
       },
       "pythno.org": {
@@ -54,13 +51,16 @@
       "pyth0n.org": {
         "mail": true
       },
+      "python.net": {
+        "mail": false
+      },
       "python.online": {
         "mail": false
       },
       "python.com": {
         "mail": true
       },
-      "python.net": {
+      "python.shop": {
         "mail": false
       }
     }
